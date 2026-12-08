@@ -160,11 +160,10 @@ The Streamlit dashboard provides four analytical sections:
 
 ## Installation and Setup
 
-
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/samruddhik10/Nassau-Candy-Profitability-Analysis.git
 cd Nassau-Candy-Profitability-Analysis
 ```
 
